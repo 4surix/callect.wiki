@@ -15,7 +15,7 @@ Un exemple pour comprendre, nous avons l’arborescence suivante :
  |- pomme
   |- piaf.cal
   |- pouf.cal
-  |- pouf
+  |- patatie
    |- hiboux.cal
 ```
 
@@ -39,4 +39,4 @@ Si vous lancez le fichier `piaf.cal`, cela va importer le fichier `pouf.cal` ave
   
 Et si on veut importer le fichier `hiboux.cal` dans le dossier `pouf` ?  
   
-Il suffit d'écrire le dossier avant le module, suivit d'une barre oblique, donc c'est à dire `import{'pouf/hiboux'}`.  
+Il suffit d'écrire le dossier avant le module, suivit d'une barre oblique, donc c'est à dire `import{'patatie/hiboux'}`.  
