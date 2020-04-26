@@ -1,10 +1,10 @@
 ## Explication
 
-Les comparaisons comme son nom l'indique compare 2 éléments, et renvoie un `pos` qui vaut `1` si la comparaison est vrai ou `nul` si la comparaison est fausse
+Les comparaisons comme son nom l'indique compare 2 éléments, et renvoie un type [pos](https://github.com/4surix/callect/wiki/Types#pos) qui vaut `1` si la comparaison est vrai ou [nul](https://github.com/4surix/callect/wiki/Types#nul) si la comparaison est fausse.
 
 Par exemple :  
-`1 < 5` renvoie un bool qui vaut 1  
-`"p" inn {"f", "l"}` renvoie un bool qui vaut 0  
+- `1 < 5` renvoie un [pos](https://github.com/4surix/callect/wiki/Types#pos) qui vaut 1  
+- `"p" in {"f", "l"}` renvoie un [nul](https://github.com/4surix/callect/wiki/Types#nul)  
 
 ## Toutes les comparaisons :  
 
@@ -27,14 +27,13 @@ Par exemple :
 ### Comparaison de valeur :   
 
 - **`>`** : Supérieur  
-- **`=>`** : Egal ou supérieur
+- **`>=`** : Égal ou supérieur
 - **`<`** : Inférieur  
 - **`<=`** : Inférieur ou égal  
 - **`==`** : Même valeur
-- **`===`** : Même objet
-- **`in`** : Element est dedans
+- **`in`** : Élément est dedans
 - **`popin`** : Index est dedans, si oui le retire
-- **`remin`** : Element est dedans, si oui le retire
+- **`remin`** : Élément est dedans, si oui le retire
 
 |  |   |   |   |   |   |  | | |
 | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | - |
@@ -43,6 +42,6 @@ Par exemple :
 | `A < B`  | X  | X  | 0 | 1 | 0 | X |
 | `A <= B`  | X | X  | 1  | 1  | 0 | X  |
 |  `A > B` | X  |  X | 0  | 0  | 1 | X  |
-|  `A => B` | X  | X  | 1  | 0 | 1 |  X |
+|  `A >= B` | X  | X  | 1  | 0 | 1 |  X |
 | `A in B`  | 1  | 0  |  X |  X | X | 0  |
 |  `A == B` |  1 | 0  | 1  | 0  | 0  | 0 | 
