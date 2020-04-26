@@ -1,0 +1,11 @@
+- Base
+    - [Installation]()
+    - [Modules/Importations](https://github.com/4surix/callect/wiki/Importation)
+    - [Types](https://github.com/4surix/callect/wiki/Types)
+
+- [Instructions](https://github.com/4surix/callect/wiki/Instructions)
+- [Méthodes spéciales](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales)
+- [Spécialités](https://github.com/4surix/callect/wiki/Sp%C3%A9cialit%C3%A9s)
+- [Comparaisons](https://github.com/4surix/callect/wiki/Comparaisons)
+- [Erreurs](https://github.com/4surix/callect/wiki/Erreurs)
+- [Opérations](https://github.com/4surix/callect/wiki/Op%C3%A9rations)
