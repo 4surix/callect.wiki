@@ -4,9 +4,8 @@ Le langage n'est disponible que sur Windows, désolé, j'essayerai pour faire au
 
 - Appuyez sur la touche `Windows` (celle avec la fenêtre) et en même temps la touche `r`.
 - Ecrivez dans la fenêtre qui apparaît : `%appdata%` et appuyez sur entrée.
-- Normalement une fenêtre s'ouvre, et créez un nouveau dossier `Callect` dedans.
 - Téléchargez les fichiers nécessaires ([cliquez ici pour télécharger](https://drive.google.com/u/0/uc?id=1gbaSMOFufygD-WIEUkES4AA3VCZ1kc0h&export=download)).
-- Une fois le `.zip` téléchargé, ouvrez le, et mettez à l'intérieur du dossier `Callect` (que vous avez créez) le **contenue** du dossier `logi` (qui est dans le `.zip`)
+- Une fois le `.zip` téléchargé, ouvrez le, et mettez le dossier `Callect` dans la fenêtre qui s'était ouverte quand vous avez écris `%appdata%`.
 - Créez un raccourcie du logiciel `Callect.exe` (`Clic droit sur le logi` -> `Créer raccourcie`) puis mettez le sur le bureau _(comme ça pas besoin de faire plein de manipulation si vous voulez accéder un jour au logiciel)_.
 - Et c'est bon ! 
 
