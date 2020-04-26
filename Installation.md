@@ -1,0 +1,50 @@
+Le langage n'est disponible que sur Windows, désolé, j'essayerai pour faire aussi Linux et Mac x3   
+
+## Mettre en place le langage
+
+- Appuyez sur la touche `Windows` (celle avec la fenêtre) et en même temps la touche `r`.
+- Ecrivez dans la fenêtre qui apparaît : `%appdata%` et appuyez sur entrée.
+- Normalement une fenêtre s'ouvre, et créez un nouveau dossier `Callect` dedans.
+- Téléchargez les fichiers nécessaires ([cliquez ici pour télécharger](https://drive.google.com/u/0/uc?id=1gbaSMOFufygD-WIEUkES4AA3VCZ1kc0h&export=download)).
+- Une fois le `.zip` téléchargé, ouvrez le, et mettez à l'intérieur du dossier `Callect` (que vous avez créez) le **contenue** du dossier `logi` (qui est dans le `.zip`)
+- Créez un raccourcie du logiciel `Callect.exe` (`Clic droit sur le logi` -> `Créer raccourcie`) puis mettez le sur le bureau _(comme ça pas besoin de faire plein de manipulation si vous voulez accéder un jour au logiciel)_.
+- Et c'est bon ! 
+
+## Associer l’extension .cal au langage
+
+- Si vous n'avez pas de fichier qui a comme extension `.cal` :
+  - Vérifiez que vous voyez bien les extensions de fichiers affichés (`.png`, `.txt`, ect...)
+  - Si vous ne les avez pas, voici un tuto : [_source_](https://www.astuces-aide-informatique.info/296/extension-fichier-windows)
+      - **Windows 7** : 
+        - Ouvrir l’explorateur de fichiers (ouvrir un dossier par exemple)
+        - Cliquer sur l’onglet Organiser
+        - Sélectionner Options des dossiers et de recherche
+        - Cliquer sur l’onglet Affichage
+        - Décocher la case Masquer les extensions des fichiers dont le type est connu
+      - **Windows 8/10** : 
+        - Ouvrir l’explorateur de fichiers (ouvrir un dossier par exemple)
+        - Cliquer sur l’onglet Affichage
+        - Sélectionner les Options (dans le ruban à droite)
+        - Sélectionner Modifier les options des dossiers et de recherche
+        - Cliquer sur l’onglet Affichage
+        - Décocher la case Masquer les extensions des fichiers dont le type est connu
+  - Clic droit sur le bureau ou dans un dossier
+  - Cliquez sur `Nouveau`
+  - Choisissez `Document texte` _(ou autre, le but c'est d'avoir un nouveau fichier)_
+  - Le fichier va apparaître, effacez son nom et son extension, il faut qu'il n'y a plus de texte, puis écrivez un nom qui vous passe par la tête et à la fin écrivez `.cal`, exemple : `pouet.cal`
+  - Appuyez sur entrée, un message va surement vous dire si vous êtes sûr de modifier l’extension du fichier, validez. Et c'est fini ! 
+- Cliquez droit sur un fichier qui a comme extension `.cal`
+- Cliquez sur `Propriété` (Tout en bas)
+- Cliquez sur `Modifier` (Vers le milieu avec l'indication `S'ouvre avec`)  
+- **Windows 7** :
+    - Cliquez sur `Parcourir` (Tout en bas)  
+- **Windows 8/10** :
+    - Cliquez sur `Plus d'application`  
+    - Cliquez sur `Rechercher une autre application sur ce PC` (Tout en bas)  
+- Appuyez sur la barre, avec le nom des dossiers tout en haut, dans une zone vide
+- Un chemin va apparaître surligné en bleu
+- Effacer le chemin, remplacez le par : `%appdata%`
+- Puis appuyez sur entrée et cela va vous redirigez vers un autre dossier (`Roaming`) _(si ça ne fonctionne pas, au lieu de `%appdata%` essayez d'écrire ça : `C:\Users\%USERNAME%\AppData\Roaming`)_
+- Rentrez dans le dossier `Callect`
+- Double cliquez sur le logiciel `Callect.exe`
+- Validez/Appliquez si besoin, et voilà !
