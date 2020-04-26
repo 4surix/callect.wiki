@@ -1,5 +1,5 @@
 - Base
-    - [Installation]()
+    - [Installation](https://github.com/4surix/callect/wiki/Installation)
     - [Modules/Importations](https://github.com/4surix/callect/wiki/Importation)
     - [Types](https://github.com/4surix/callect/wiki/Types)
 
