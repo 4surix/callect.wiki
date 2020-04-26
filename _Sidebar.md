@@ -9,3 +9,4 @@
 - [Comparaisons](https://github.com/4surix/callect/wiki/Comparaisons)
 - [Erreurs](https://github.com/4surix/callect/wiki/Erreurs)
 - [Opérations](https://github.com/4surix/callect/wiki/Op%C3%A9rations)
+- [Fonctions natives](https://github.com/4surix/callect/wiki/Fonctions-natives)
