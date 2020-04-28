@@ -2,6 +2,8 @@ Le langage n'est disponible que sur Windows, désolé, j'essayerai pour faire au
 
 ## Mettre en place le langage
 
+🎥 [Le tutoriel en vidéo !](https://youtu.be/TEsN8XmwXu4)
+
 - Appuyez sur la touche `Windows` (celle avec la fenêtre) et en même temps la touche `r`.
 - Ecrivez dans la fenêtre qui apparaît : `%appdata%` et appuyez sur entrée.
 - Téléchargez les fichiers nécessaires ([cliquez ici pour télécharger](https://drive.google.com/u/0/uc?id=1gbaSMOFufygD-WIEUkES4AA3VCZ1kc0h&export=download)).
@@ -10,6 +12,8 @@ Le langage n'est disponible que sur Windows, désolé, j'essayerai pour faire au
 - Et c'est bon ! 
 
 ## Associer l’extension .cal au langage
+
+🎥 [Le tutoriel en vidéo !](https://youtu.be/AP436Imica8)
 
 - Si vous n'avez pas de fichier qui a comme extension `.cal` :
   - Vérifiez que vous voyez bien les extensions de fichiers affichés (`.png`, `.txt`, ect...)
