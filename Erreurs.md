@@ -26,8 +26,8 @@ Parce que l'erreur que vous attrapez, peut venir de n'importe lequel de ces lign
 
 ### NotSupported
   
-Cette erreur intervient lorsque l'objet ne prend pas en charge quelque chose.  
-Par exemple un type `txt` ne peut pas être soustrait, donc si vous essayer il va renvoyer `NotSupported`.  
+Cette erreur intervient lorsque l'objet ne prend pas en charge quelque chose, généralement une [méthodes spéciales](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales).  
+Par exemple un type [txt](https://github.com/4surix/callect/wiki/Types#txt) ne peut pas être soustrait, donc si vous essayer il va renvoyer `NotSupported`.  
 
 ### NotDefined  
   
@@ -36,11 +36,11 @@ Par exemple si vous avez écris `pouet + 1` et que nul part dans votre programme
 
 ### NotCompatible  
   
-Additionner du texte avec un nombre, ou une liste avec un texte, c'est assez bisard.  
-Du coup l'orsqu'un type n'est pas compatible avec un autre type cela lève cette erreur.  
+Additionner du texte avec un nombre, ou une liste avec un texte, c'est assez bizarre.  
+Du coup lorsqu'un type n'est pas compatible avec un autre type cela lève cette erreur.  
 
 Attention à ne pas confondre avec `NotSupported`.  
-Par exemple, un type `txt` ne peut pas être soustrait donc lève `NotSupported` car il ne supporte pas la soustraction, par contre il peut être additionné mais seulement avec d'autre type `txt`, donc si on met autre chose cela lève l'erreur `NotCompatible`.  
+Par exemple, un type [txt](https://github.com/4surix/callect/wiki/Types#txt) ne peut pas être soustrait donc lève `NotSupported` car il ne supporte pas la soustraction, par contre il peut être additionné mais seulement avec d'autre type [txt](https://github.com/4surix/callect/wiki/Types#txt), donc si on met autre chose cela lève l'erreur `NotCompatible`.  
   
 ### AllNonexistent
   
