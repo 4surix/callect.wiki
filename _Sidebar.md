@@ -15,3 +15,4 @@
     - [Spécialités](https://github.com/4surix/callect/wiki/Sp%C3%A9cialit%C3%A9s)
     - [Erreurs](https://github.com/4surix/callect/wiki/Erreurs)
     - [Fonctions natives](https://github.com/4surix/callect/wiki/Fonctions-natives)
+    - [Gestion des fichiers](https://github.com/4surix/callect/wiki/Gestion-des-fichiers)
