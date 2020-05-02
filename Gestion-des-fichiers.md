@@ -8,7 +8,11 @@ Renvoie un type `fichier`.
 
 #### chemin:[txt](https://github.com/4surix/callect/wiki/Types#txt)
 
-Chemin du fichier.
+Chemin du fichier.  
+
+Si nous ouvrons un programme qui se situe dans `C:/Users/Asurix/Desktop/` et qui veut ouvrir le fichier `pomme.txt` situé au même endroit que le programme, chemin vaudra :
+- Global : `C:/Users/Asurix/Desktop/pomme.txt`
+- Local : `pomme.txt`
 
 #### mode:[txt](https://github.com/4surix/callect/wiki/Types#txt)
 
