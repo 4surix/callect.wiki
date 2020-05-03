@@ -19,6 +19,10 @@ Merci aux personnes qui prendront le temps de lire, voir même de tester le lang
     - [Comparaisons](https://github.com/4surix/callect/wiki/Comparaisons)
     - [Instructions](https://github.com/4surix/callect/wiki/Instructions)
 
+- Gestion
+    - [Fichiers](https://github.com/4surix/callect/wiki/Gestion-des-fichiers)
+    - [Variables](https://github.com/4surix/callect/wiki/Gestion-des-variables)
+
 - Autre
     - [Méthodes spéciales](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales)
     - [Spécialités](https://github.com/4surix/callect/wiki/Sp%C3%A9cialit%C3%A9s)
