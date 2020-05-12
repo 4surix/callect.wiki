@@ -14,6 +14,8 @@ Vous pouvez aussi utiliser les retours à la ligne `\n` et les tabulations `\t`.
     - `.split{sep:txt}`
     - `.upper{}`
     - `.lower{}`
+    - `.join{value}`
+    - `.replace{a:txt, b:txt}`
 - Méthodes spéciales :
     - [`add__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#add__)
     - [`mul__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#mul__)
@@ -107,15 +109,15 @@ pouet = 0
 - Explication :  
 Le type table permet de contenir des objets indexés par un index. 
 - Méthodes:
-    - `add{obj}`
-    - `rem{obj}`
-    - `remall{obj}`
-    - `pop{index}`
-    - `join{value:txt}`
-    - `index{value}`
-    - `indexs{}`
-    - `value{index}`
-    - `values{}`
+    - `.add{obj}`
+    - `.rem{obj}`
+    - `.remall{obj}`
+    - `.pop{index}`
+    - `.insert{index, value}`
+    - `.index{value}`
+    - `.indexs{}`
+    - `.value{index}`
+    - `.values{}`
 - Méthodes spéciales :
     - [`in__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#in__)
     - [`popin__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#&popin__)
