@@ -35,7 +35,23 @@ Affiche l'élément.
 ```lua
 print{'Piou piou piou'}
 ```
-
+  
+On peut aussi le positionner précisément dans la console : 
+```lua
+print{'abcd'}
+print{'e', 'x'=2, 'y'=1}
+```
+Affiche `aecd`.
+  
+## printANSI
+  
+Affiche du texte en plus d'être compatible avec les séquences d'échappement ANSI. Il y a aussi le module `ansi` à disposition.
+  
+```lua
+ANSI = import{'ansi'}
+printANSI{ANSI.FG.red, "pomme"}
+```
+  
 ## input
   
 Demande une information à l'utilisateur.
