@@ -13,6 +13,7 @@
 - Gestion
     - [Fichiers](https://github.com/4surix/callect/wiki/Gestion-des-fichiers)
     - [Variables](https://github.com/4surix/callect/wiki/Gestion-des-variables)
+    - [Types](https://github.com/4surix/callect/wiki/V%C3%A9rification-de-type)
 
 - Autre
     - [Méthodes spéciales](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales)
