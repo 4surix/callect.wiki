@@ -1,6 +1,6 @@
 ## Zones
 Les variables sont enregistrées par zone.  
-Chaque zone correspond à une nouvelle fonction, donc à chaque fois qu'on appel une fonction on rentre dans une nouvelle zone.  
+Chaque zone correspond à un nouveau objet, donc à chaque fois qu'on appel un objet on rentre dans une nouvelle zone.  
 Dans cette exemple, l’accès jusqu'au `print{boom}` passe par 4 zones :
 ```lua
 @'zkibidi' {boom} [
@@ -54,6 +54,7 @@ puf = 1
 
 zouuup{}
 ```
+ 
 ## Exemple
 ```lua
 pomme = 'rouge'
