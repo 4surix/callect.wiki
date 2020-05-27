@@ -9,8 +9,6 @@ Merci aux personnes qui prendront le temps de lire, voir même de tester le lang
   
 ### Pages
 
-### Pages
-
 - Base
     - [Installation](https://github.com/4surix/callect/wiki/Installation)
     - [Modules/Importations](https://github.com/4surix/callect/wiki/Importation)
