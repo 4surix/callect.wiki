@@ -15,6 +15,11 @@
     - [Variables](https://github.com/4surix/callect/wiki/Gestion-des-variables)
     - [Types](https://github.com/4surix/callect/wiki/V%C3%A9rification-de-type)
 
+- Events
+    - [Vars](https://github.com/4surix/callect/wiki/Event-vars)
+    - [Keys](https://github.com/4surix/callect/wiki/Event-keys)
+    - [Date](https://github.com/4surix/callect/wiki/Event-date)
+
 - Autre
     - [Méthodes spéciales](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales)
     - [Spécialités](https://github.com/4surix/callect/wiki/Sp%C3%A9cialit%C3%A9s)
