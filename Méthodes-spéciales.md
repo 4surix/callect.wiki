@@ -1,3 +1,20 @@
+### bool__
+
+```js
+@'example' self {
+    value
+
+    @'bool__' self parent [return parent.value]
+} [
+    self.value = value
+]
+
+obj = example{1}
+
+!obj == 0
+!!obj == 1
+```
+
 ### ega__
 
 ```js
