@@ -53,7 +53,7 @@ Ce sont les nombres positifs, ils peuvent s'additionner, se soustraire, être en
 - Code : 
 ```lua
 pouet = 123
-pouet{} //124//
+pouet{} == 124 //Incrémentation//
 ```  
 
 ## neg
@@ -79,7 +79,7 @@ Pareil que le type pos mais cela concerne les nombres négatifs. Sauf que cette 
 - Code : 
 ```lua
 pouet = -456
-pouet{} //-455//
+pouet{} == -457 //Décrémentation//
 ```  
 
 ## nul
@@ -105,6 +105,7 @@ C'est tout simplement le chiffre `0` et c'est le **seul** type du langage qui va
 - Code : 
 ```lua
 pouet = 0
+pouet{} == 0
 ```  
 
 ## table  
@@ -132,11 +133,14 @@ Le type table permet de contenir des objets indexés par un index.
 - Code: 
 ```lua
 hiboux = {1, 2, 3}
-hiboux{4, 5, 6} //{1, 2, 3, 4, 5, 6}//
+hiboux{4, 5, 6}
+hiboux == {1, 2, 3, 4, 5, 6}
+
 hiboux = {"pomme"=23, "flute"="zut"}
 hiboux = {56, "pouet", 456="rouge", -98, "pomme"="verte"}
 hiboux = {"pomme"="fraise"="cerise"="rouge"}
-print{hiboux} //
+print{hiboux} 
+//
 {
     "pomme"="rouge",
     "fraise"="rouge",
@@ -159,5 +163,6 @@ Si une table n'a pas été définie dans l'objet (`@'pomme' []`), l'objet est au
     self.piaf = pouf
 ]
 
-patatie{12345}
+patate = patatie{12345}
+patate.piaf == 12345
 ```
