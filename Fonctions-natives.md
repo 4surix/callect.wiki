@@ -49,7 +49,7 @@ Affiche du texte en plus d'être compatible avec les séquences d'échappement A
   
 ```lua
 ANSI = import{'ansi'}
-printANSI{ANSI.FG.red, "pomme"}
+printANSI{ANSI.FG.red, "pomme", ANSI.FG.reset}
 ```
   
 ## input
@@ -89,7 +89,7 @@ len{'abc'} == 3
   
 ## open
   
-Pour ouvrir des fichiers.
+Pour ouvrir des fichiers. Pour plus d'info voir [Gestion des fichiers](https://github.com/4surix/callect/wiki/Gestion-des-fichiers).  
 
 ```lua
 piaf = open{'piaf.txt', 'write'}
@@ -107,7 +107,7 @@ nbr_alea = random{3, 6}
 
 ## nbr
   
-Objet du type `nbr`; le type parent de [pos](https://github.com/4surix/callect/wiki/Types#pos) et [neg](https://github.com/4surix/callect/wiki/Types#neg).
+Objet du type `nbr`; le type parent de [pos](https://github.com/4surix/callect/wiki/Types#pos), [neg](https://github.com/4surix/callect/wiki/Types#neg) et [nul](https://github.com/4surix/callect/wiki/Types#nul).
 
 ```lua
 pouet:nbr = "123"
