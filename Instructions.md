@@ -4,31 +4,6 @@
 ## for
 
 L'instruction for est utilisée pour récupérer chaque élément d'un objet.  
-L'élément récupérer change suivant le type de l'objet :  
-
-### txt
-
-Si le type est un [txt]() alors la boucle va récupérer chaque caractère de l'objet. Les éléments seront de type [txt]().
-
-```
-for caractère in "patatie" [
-    print{caractère}
-]
-```
-
-### table
-
-Si le type est un [table]() alors la boucle va récupérer chaque caractère de l'objet. Les éléments seront de type [txt]().
-
-```
-for caractère in "patatie" [
-    print{caractère}
-]
-```
-
-### interval
-
-Si le type est un [inteval]() alors la boucle va récupérer chaque caractère de l'objet. Les éléments seront de type [txt]().
 
 ```
 for caractère in "patatie" [
