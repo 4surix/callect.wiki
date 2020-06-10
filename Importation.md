@@ -32,7 +32,7 @@ fraise = 'rouge'
 
 Dans le fichier `hiboux.cal` il y a :
 ```lua
-piaf = import{'piaf'}
+pomme = "verte"
 ```
 
 Si vous lancez le fichier `piaf.cal`, cela va importer le fichier `pouf.cal` avec `import{'pouf'}` (on notera qu'il ne faut pas mettre l’extension) et renvoyer une table avec les variables, donc cela va ressembler à `{'fraise'='rouge'}` et rajouter en plus ses variables dans le fichier.   
