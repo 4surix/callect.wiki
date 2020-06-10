@@ -22,6 +22,7 @@ Vous pouvez aussi utiliser les retours à la ligne `\n` et les tabulations `\t`.
     - [`in__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#in__)
     - [`ega__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#ega__)
     - [`call__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#call__)
+    - [`bool__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#bool__)
 - Code : 
 ```lua
 pouf = "Hiboux"
@@ -48,6 +49,7 @@ Ce sont les nombres positifs, ils peuvent s'additionner, se soustraire, être en
     - [`exp__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#exp__)
     - [`rac__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#&rac__)
     - [`call__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#call__)
+    - [`bool__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#bool__)
 - Code : 
 ```lua
 pouet = 123
@@ -73,6 +75,7 @@ Pareil que le type pos mais cela concerne les nombres négatifs. Sauf que cette 
     - [`exp__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#exp__)
     - [`rac__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#&rac__)
     - [`call__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#call__)
+    - [`bool__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#bool__)
 - Code : 
 ```lua
 pouet = -456
@@ -98,6 +101,7 @@ C'est tout simplement le chiffre `0` et c'est le **seul** type du langage qui va
     - [`exp__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#exp__)
     - [`rac__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#&rac__)
     - [`call__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#call__)
+    - [`bool__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#bool__)
 - Code : 
 ```lua
 pouet = 0
@@ -124,6 +128,7 @@ Le type table permet de contenir des objets indexés par un index.
     - [`remin__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#&remin__)
     - [`ega__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#ega__)
     - [`call__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#call__)
+    - [`bool__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#bool__)
 - Code: 
 ```lua
 hiboux = {1, 2, 3}
