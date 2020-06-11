@@ -17,10 +17,14 @@ except NotSupported [
 except NotCompatible [
     print{"Le type n'est pas bon !"}
 ]
+else [
+   print{"Tout est bon."}
+]
 ```  
   
 Vous ne pouvez mettre qu'une seul ligne de vérification, car je pense que mettre plusieurs lignes est une mauvaise idée.  
-Parce que l'erreur que vous attrapez, peut venir de n'importe lequel de ces lignes et donc mettre qu'une seul ligne permet de bien cibler l'erreur, surtout si dans votre essaie (`try`, essaie en français) vous appelez plusieurs objet qui pourront causer plusieurs même erreurs possible.  
+Parce que l'erreur que vous attrapez, peut venir de n'importe lequel de ces lignes et donc mettre qu'une seul ligne permet de bien cibler l'erreur.  
+Vous pouvez toujours mettre un bloc de code (`[]`) si vous voulez vraiment mettre plusieurs lignes.  
   
 ## Liste des erreurs
 
@@ -36,15 +40,15 @@ Par exemple si vous avez écris `pouet + 1` et que nul part dans votre programme
 
 ### NotCompatible  
   
-Additionner du texte avec un nombre, ou une liste avec un texte, c'est assez bizarre.  
+Additionner du texte avec un nombre, ou multiplier une liste avec un texte, c'est assez bizarre.   
 Du coup lorsqu'un type n'est pas compatible avec un autre type cela lève cette erreur.  
-
-Attention à ne pas confondre avec `NotSupported`.  
-Par exemple, un type [txt](https://github.com/4surix/callect/wiki/Types#txt) ne peut pas être soustrait donc lève `NotSupported` car il ne supporte pas la soustraction, par contre il peut être additionné mais seulement avec d'autre type [txt](https://github.com/4surix/callect/wiki/Types#txt), donc si on met autre chose cela lève l'erreur `NotCompatible`.  
+  
+Attention à ne pas confondre avec [`NotSupported`](https://github.com/4surix/callect/wiki/Erreurs#notsupported).  
+Par exemple, un type [txt](https://github.com/4surix/callect/wiki/Types#txt) ne peut pas être soustrait donc lève [`NotSupported`](https://github.com/4surix/callect/wiki/Erreurs#notsupported) car il ne supporte pas la soustraction; par contre il peut être additionné mais seulement avec d'autre type [txt](https://github.com/4surix/callect/wiki/Types#txt), donc si on met un objet d'un autre type cela lève l'erreur `NotCompatible`.  
   
 ### AllNonexistent
   
-Erreur levée lorsque toutes les vérifications sont fausse. Voir [vérificateur d’existence]() pour en savoir plus.  
+Erreur levée lorsque toutes les vérifications sont fausse. Voir [vérificateur d’existence](https://github.com/4surix/callect/wiki/Sp%C3%A9cialit%C3%A9s#v%C3%A9rification-dexistence) pour en savoir plus.  
   
 ### NotItem
   
