@@ -11,12 +11,11 @@ Il est important de savoir que le chemin de base est celui du dossier où le fic
 Un exemple pour comprendre, nous avons l’arborescence suivante :
 ```
 - Bureau
-|- pouet
- |- pomme
-  |- piaf.cal
-  |- pouf.cal
-  |- patatie
-   |- hiboux.cal
+|- pomme
+ |- piaf.cal
+ |- pouf.cal
+ |- patatie
+  |- hiboux.cal
 ```
 
 Dans le fichier `piaf.cal` il y a :
@@ -35,7 +34,7 @@ Dans le fichier `hiboux.cal` il y a :
 pomme = "verte"
 ```
 
-Si vous lancez le fichier `piaf.cal`, cela va importer le fichier `pouf.cal` avec `import{'pouf'}` (on notera qu'il ne faut pas mettre l’extension) et renvoyer une table avec les variables, donc cela va ressembler à `{'fraise'='rouge'}` et rajouter en plus ses variables dans le fichier.   
+Si vous lancez le fichier `piaf.cal`, cela va importer le fichier `pouf.cal` avec `import{'pouf'}` _(on notera qu'il ne faut pas mettre l’extension)_ et renvoyer une table avec les variables, donc cela va ressembler à `{'fraise'='rouge'}` et rajouter en plus ses variables dans le fichier.   
   
 Et si on veut importer le fichier `hiboux.cal` dans le dossier `patatie` ?  
   
