@@ -22,7 +22,7 @@ print{"Cela fait: " + txt{pouf}}
    
 ### Quel est la différence ?  
   
-- Déjà, `pouet = pos{input{">> "}}` est plus lent car il fait un appel, contrairement à `pouet:pos = input{">> "}` qui fait juste une comparaison a l'intérieur du langage.  
+- Déjà, `pouet = pos{input{">> "}}` est plus lent car il fait un appel, contrairement à `pouet:pos = input{">> "}` qui fait juste une comparaison à l'intérieur du langage.  
 - De plus, `pouet = pos{input{">> "}}` convertie toujours l'objet, alors que `pouet:pos = input{">> "}` convertie seulement si ce n'est pas un type [pos](https://github.com/4surix/callect/wiki/Types#pos), cela évite donc des conversions inutiles.  
 
 ## Comment ça fonctionne pour les types personnalisés ?
@@ -30,7 +30,6 @@ print{"Cela fait: " + txt{pouf}}
 Si vous faite vos propres type, il faut du coup faire comme ça : 
 ```lua
 @'int' {value
-    @'obj__' self parent [return parent.value] 
     @'add__' self parent {value} [return parent.value + value]
 } [
     self.value:nbr = (value:txt).split{'.'} # 1
