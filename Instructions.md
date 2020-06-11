@@ -103,12 +103,12 @@ print{'a:', a} // a: 5 //
 ## return
 
 ```
-@'cuik' [765]
+@'cuik' {} [765]
 
 print{cuik{}} // <objet cuik> //
 ```
 ```
-@'cuik' [return 765]
+@'cuik' {} [return 765]
 
 print{cuik{}} // 765 //
 ```
