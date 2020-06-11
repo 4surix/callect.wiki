@@ -37,6 +37,6 @@ pomme = "verte"
 
 Si vous lancez le fichier `piaf.cal`, cela va importer le fichier `pouf.cal` avec `import{'pouf'}` (on notera qu'il ne faut pas mettre l’extension) et renvoyer une table avec les variables, donc cela va ressembler à `{'fraise'='rouge'}` et rajouter en plus ses variables dans le fichier.   
   
-Et si on veut importer le fichier `hiboux.cal` dans le dossier `pouf` ?  
+Et si on veut importer le fichier `hiboux.cal` dans le dossier `patatie` ?  
   
 Il suffit d'écrire le dossier avant le module, suivit d'une barre oblique, donc c'est à dire `import{'patatie/hiboux'}`.  
