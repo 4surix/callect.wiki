@@ -1,4 +1,12 @@
-Le langage n'est disponible que sur Windows, désolé, j'essayerai pour faire aussi Linux et Mac x3   
+# Construction
+La version de Python utilisée l'ors de la construction est `3.6`.  
+Le module utilisée pour la construction est [`pyinstaller`](https://www.pyinstaller.org/).  
+  
+Si vous voulez construire le langage sur Linux ou Mac _(voir Windows aussi même si cela est déjà fait)_, vous pouvez télécharger le code du langage. Puis en utilisant le cmd Windows, le shell Linux, ou autre; situez vous dans le dossier contenant le code du langage, ensuite écrivez cette commande :  
+  
+`pyinstaller make_exe.py --onefile --name Callect`
+
+# Installation (Windows)
 
 ## Mettre en place le langage
 
