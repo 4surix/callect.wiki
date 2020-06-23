@@ -61,5 +61,18 @@ pof = 1 V 2 V 3
 Résultat : `1`  
   
 _Attention à bien mettre au moins un espace avant et après `V`, sinon cela ne fonctionnera pas._  
-✔️ `6 V 6`, `a V b`, `OBJET_NOUV V 14`, `9     V   3`  
-❌ `6V6`, `a Vb`, `OBJET_NOUVV 14`  
+✔️
+```
+6 V 6
+a V b
+OBJET_NOUV V 14
+9     V   3
+resultat = 123
+           V 567
+```  
+❌
+```
+6V6
+a Vb
+OBJET_NOUVV 14
+``` 
