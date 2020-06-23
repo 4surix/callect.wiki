@@ -49,7 +49,7 @@ Très important pour que le fichier soit utilisé par d'autre programme.
 
 ## Exemple
 
-```python
+```lua
 try fichier = open{'cuik.txt', 'write'}
 except FileNotFound [
     fichier = open{'cuik.txt', 'new'}
