@@ -44,7 +44,7 @@ Cela affichera bien 2 fois `pouf` comme l'autre exemple.
 Vous pouvez aussi utiliser des `RedirecPoint`.  
 Exemple :
 ```python
-envent changevars (arbre.branches == 12) [
+event changevars (arbre.branches == 12) [
     print{"pouf"}
 ]
 
