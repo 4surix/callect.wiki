@@ -5,7 +5,6 @@
     - [Modules/Importations](https://github.com/4surix/callect/wiki/Importation)
     - [Types](https://github.com/4surix/callect/wiki/Types)
     - [Méthodes spéciales](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales)
-    - [Spécialités](https://github.com/4surix/callect/wiki/Sp%C3%A9cialit%C3%A9s)
     - [Erreurs](https://github.com/4surix/callect/wiki/Erreurs)
     - [Fonctions natives](https://github.com/4surix/callect/wiki/Fonctions-natives)
 
@@ -23,3 +22,7 @@
     - [Vars](https://github.com/4surix/callect/wiki/Event-vars)
     - [Keys](https://github.com/4surix/callect/wiki/Event-keys)
     - [Date](https://github.com/4surix/callect/wiki/Event-date)
+
+- Plus
+    - [Vérification d’existence](https://github.com/4surix/callect/wiki/V%C3%A9rification-d%E2%80%99existence)
+    - [Appel dynamique](https://github.com/4surix/callect/wiki/Appel-dynamique)
