@@ -32,27 +32,16 @@ pouet{1}
 
 ## Variable local
 Les variables en arguments, déjà existant ou non dans les autres zones, sont automatiquement crées dans la zone de la fonction.  
+De même pour les variables créer à l'intérieur.  
 ```lua
 @'zouuup' {puf} [
+
+    paf = 2
     
-    print{puf}
+    print{puf, paf}
 ]
 
 zouuup{1}
-```
-Vous pouvez aussi utiliser `local` pour créer des variables localement.  
-Donc si on réécris l'exemple au dessus avec `local` :  
-```lua
-@'zouuup' {} [
-
-    local puf = puf
-    
-    print{puf}
-]
-
-puf = 1
-
-zouuup{}
 ```
  
 ## Exemple
@@ -67,12 +56,12 @@ banane = 'jaune'
 
     banane = 'mûr'
     
-    local pomme = 'verte'
+    global pomme = 'verte'
 ]
 
 wouf{}
 
-print{pomme} //rouge//
-print{banane} //mûr//
+print{pomme} //verte//
+print{banane} //jaune//
 print{poire} //Erreur, la variable n'existe pas !//
 ```
