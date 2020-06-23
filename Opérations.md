@@ -51,12 +51,12 @@ Résultat : `8`
 
 ## V
 Le symbole pour les racines, et j'ai bien dit **racines**, pas racine carré.  
-Pourquoi avoir choisie `V` ? Parce que c'est ce qu'on obtient quand on retourne `^`, et que cela le plus ressemblant de `√`.  
-Pour faire une racine carré il suffit de mettre 2, pour une racine au cube 3, ect... vous avez comprit.  
+Pourquoi avoir choisie `V` ? Parce que c'est ce qu'on obtient quand on retourne `^`, et que c'est le plus ressemblant de `√`.  
+Pour faire une racine carré il suffit de mettre 2, pour une racine au cube 3, ect, vous avez compris.  
 `9 V 2` = `3` (racine carré de 9, c'est 3), `6 ^ 4 V 4` = `6`  
 Exemple :  
 ```lua
-pof = 1 V 2 V 3
+pof = 16 V 2 V 2
 ```
 Résultat : `1`  
   
