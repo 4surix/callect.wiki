@@ -48,7 +48,7 @@ Par exemple, un type [txt](https://github.com/4surix/callect/wiki/Types#txt) ne 
   
 ### AllNonexistent
   
-Erreur levée lorsque toutes les vérifications sont fausse. Voir [vérificateur d’existence](https://github.com/4surix/callect/wiki/Sp%C3%A9cialit%C3%A9s#v%C3%A9rification-dexistence) pour en savoir plus.  
+Erreur levée lorsque toutes les vérifications sont fausse. Voir [vérificateur d’existence](https://github.com/4surix/callect/wiki/V%C3%A9rification-d%E2%80%99existence) pour en savoir plus.  
   
 ### NotItem
   
