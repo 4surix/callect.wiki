@@ -29,10 +29,10 @@ print{"Cela fait: " + txt{pouf}}
 
 Si vous faite vos propres type, il faut du coup faire comme ça : 
 ```lua
-@'int' {value
-    @'add__' self parent {value} [return parent.value + value]
-} [
+@'int' {value} [
     self.value:nbr = (value:txt).split{'.'} # 1
+    self.add__ = @ self parent {value} [return parent.value + value]
+    return self
 ]
 
 pouf:int = 4.67
