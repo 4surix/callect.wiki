@@ -19,9 +19,9 @@
     - [Types](https://github.com/4surix/callect/wiki/V%C3%A9rification-de-type)
 
 - Events
-    - [Vars](https://github.com/4surix/callect/wiki/Event-vars)
-    - [Keys](https://github.com/4surix/callect/wiki/Event-keys)
-    - [Date](https://github.com/4surix/callect/wiki/Event-date)
+    - [Affectation variables](https://github.com/4surix/callect/wiki/Event-vars)
+    - [Touches clavier](https://github.com/4surix/callect/wiki/Event-keys)
+    - [Date et heure](https://github.com/4surix/callect/wiki/Event-date)
 
 - Plus
     - [Vérification d’existence](https://github.com/4surix/callect/wiki/V%C3%A9rification-d%E2%80%99existence)
