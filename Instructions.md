@@ -11,6 +11,16 @@ for caractère in "patatie" [
 ]
 ```
 
+## ifor
+
+L'instruction ifor est utilisée pour récupérer chaque index et élément d'un objet.  
+
+```
+ifor index, fruit in {"pomme", "poire", "fraise"} [
+    print{"Fruit " + fruit:txt +" n°" + index:txt}
+]
+```
+
 ## repeat
 
 Répète plusieurs fois le code.
@@ -115,9 +125,12 @@ print{cuik{}} // 765 //
 
 ## try/except
 
-```
+```python
 try pomme = "3" + 4
 except [
-    pomme = 6
+    pomme = 3 + 4 + 5
+]
+else [
+    pomme = pomme + 5
 ]
 ```
