@@ -124,6 +124,7 @@ Le type table permet de contenir des objets indexés par un index.
     - `.value{index}`
     - `.values{}`
 - Méthodes spéciales :
+    - [`mul__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#mul__)
     - [`in__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#in__)
     - [`popin__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#&popin__)
     - [`remin__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#&remin__)
