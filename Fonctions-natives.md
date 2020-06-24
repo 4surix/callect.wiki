@@ -9,7 +9,7 @@ Retourne l'objet type de l'objet.
 ```lua
 pouet = "a"
 txt = type{pouet}
-paf = txt{1}
+"1" == txt{1}
 ```
 
 ## int
@@ -38,7 +38,6 @@ print{'Piou piou piou'}
   
 On peut aussi le positionner précisément dans la console : 
 ```lua
-print{'abcd'}
 print{'e', 'x'=2, 'y'=1}
 ```
 Affiche `aecd`.
@@ -66,6 +65,12 @@ Renvoie un type [table](https://github.com/4surix/callect/wiki/Types#table) cont
 
 ```lua
 now{} == {2020, 04, 26, 18, 34, 44}
+```
+
+`now` posséde aussi une méthode `.time{}` qui renvoie un type [pos](https://github.com/4surix/callect/wiki/Types#pos) corespondant au temps UTC en seconde.
+
+```lua
+now.time{} == 159303455.1961
 ```
   
 ## stop
