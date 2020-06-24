@@ -89,25 +89,25 @@ else [
 
 # Autre
 
-## local
+## global
 
 ```
 a = 5
 
-@'cuik' [a = 234]
+@'cuik' {} [a = 234]
 
 cuik{}
 
-print{'a:', a} // a: 234 //
+a == 5
 ```
 ```
 a = 5
 
-@'cuik' [local a = 234]
+@'cuik' {} [global a = 234]
 
 cuik{}
 
-print{'a:', a} // a: 5 //
+a == 234
 ```
 
 ## return
@@ -115,12 +115,12 @@ print{'a:', a} // a: 5 //
 ```
 @'cuik' {} [765]
 
-print{cuik{}} // <objet cuik> //
+cuik{} == 0
 ```
 ```
 @'cuik' {} [return 765]
 
-print{cuik{}} // 765 //
+cuik{} == 765
 ```
 
 ## try/except
