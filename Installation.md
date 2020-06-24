@@ -14,7 +14,7 @@ Si vous voulez construire le langage sur Linux ou Mac _(voir Windows aussi même
 
 - Appuyez sur la touche `Windows` (celle avec la fenêtre) et en même temps la touche `r`.
 - Ecrivez dans la fenêtre qui apparaît : `%appdata%` et appuyez sur entrée.
-- Téléchargez les fichiers nécessaires ([cliquez ici pour télécharger](https://github.com/4surix/callect/releases/download/v1.0.0-pre4/CallectWindows.zip)).
+- Téléchargez les fichiers nécessaires ([cliquez ici pour télécharger](https://github.com/4surix/callect/releases/download/v1.0.0-pre5/CallectWindows.zip)).
 - Une fois le `.zip` téléchargé, ouvrez le, et mettez le dossier `Callect` dans la fenêtre qui s'était ouverte quand vous avez écris `%appdata%`.
 - Créez un raccourcie du logiciel `Callect.exe` (`Clic droit sur le logi` -> `Créer raccourcie`) puis mettez le sur le bureau _(comme ça pas besoin de faire plein de manipulation si vous voulez accéder un jour au logiciel)_.
 - Et c'est bon ! 
