@@ -1,3 +1,8 @@
+# Sommaire
+- [Construction]()
+- [Installation]()
+- [Coloration]()
+
 # Construction
 La version de Python utilisée l'ors de la construction est `3.6`.  
 Le module utilisée pour la construction est [`pyinstaller`](https://www.pyinstaller.org/).  
@@ -59,3 +64,8 @@ Si vous voulez construire le langage sur Linux ou Mac _(voir Windows aussi même
 - Rentrez dans le dossier `Callect`
 - Double cliquez sur le logiciel `Callect.exe`
 - Validez/Appliquez si besoin, et voilà !
+
+# Coloration syntaxe
+
+- [Coloration Sublime Text 3](https://github.com/4surix/callect/releases/download/v1.0.0-pre5/Callect.sublime-package), à mettre dans `Packages/`.
+- [Coloration Lite](https://github.com/4surix/callect/releases/download/v1.0.0-pre5/language_callect.lua), à mettre dans `data/plugins`.
