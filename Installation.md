@@ -1,7 +1,7 @@
 # Sommaire
-- [Construction]()
-- [Installation]()
-- [Coloration]()
+- [Construction](https://github.com/4surix/callect/wiki/Installation#construction)
+- [Installation](https://github.com/4surix/callect/wiki/Installation#installation-windows)
+- [Coloration syntaxique (ST3 et Lite)](https://github.com/4surix/callect/wiki/Installation#coloration-syntaxe)
 
 # Construction
 La version de Python utilisée l'ors de la construction est `3.6`.  
@@ -65,7 +65,7 @@ Si vous voulez construire le langage sur Linux ou Mac _(voir Windows aussi même
 - Double cliquez sur le logiciel `Callect.exe`
 - Validez/Appliquez si besoin, et voilà !
 
-# Coloration syntaxe
+# Coloration syntaxique
 
-- [Coloration Sublime Text 3](https://github.com/4surix/callect/releases/download/v1.0.0-pre5/Callect.sublime-package), à mettre dans `Packages/`.
-- [Coloration Lite](https://github.com/4surix/callect/releases/download/v1.0.0-pre5/language_callect.lua), à mettre dans `data/plugins`.
+- [Coloration pour Sublime Text 3](https://github.com/4surix/callect/releases/download/v1.0.0-pre5/Callect.sublime-package), à mettre dans `Packages/`.
+- [Coloration pour Lite](https://github.com/4surix/callect/releases/download/v1.0.0-pre5/language_callect.lua), à mettre dans `data/plugins/`.
