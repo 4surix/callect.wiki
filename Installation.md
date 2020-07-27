@@ -1,7 +1,7 @@
 # Sommaire
 - [Construction](https://github.com/4surix/callect/wiki/Installation#construction)
 - [Installation](https://github.com/4surix/callect/wiki/Installation#installation-windows)
-- [Coloration syntaxique (ST3 et Lite)](https://github.com/4surix/callect/wiki/Installation#coloration-syntaxe)
+- [Coloration syntaxique (ST3 et Lite)](https://github.com/4surix/callect/wiki/Installation#coloration-syntaxique)
 
 # Construction
 La version de Python utilisée l'ors de la construction est `3.6`.  
