@@ -1,8 +1,7 @@
 
 Les events, ou événements, se déclenche lorsque que quelque chose se produit.  
 Pour les cas des events keys, cette chose qui se produit est une touche de clavier pressée, soit une « key ».  
-Il faut qu'en plus la comparaison soit vrai.  
-  
+
 Pour mieux comprendre voici à quoi ressemble un event :  
 
 ```python
@@ -10,6 +9,8 @@ event keypress 'a' [
     print{"poire"}
 ]
 ```
+  
+Si on traduit cette event, cela donne : dès que l'utilisateur appuiera sur la touche `a` **minuscule** de son clavier cela affichera `poire`.  
   
 On peut rajouter une condition si besoin :  
 
@@ -19,7 +20,6 @@ event keypress 'a' (pomme == 'verte') [
 ]
 ```
   
-Si on traduit cette event, cela donne : dès que l'utilisateur appuiera sur la touche `a` **minuscule** de son clavier cela affichera `poire`.  
   
 ### Touches disponible : 
 | Touches | Description |
@@ -34,3 +34,11 @@ Si on traduit cette event, cela donne : dès que l'utilisateur appuiera sur la t
 |`Down`   | Touche flèche du bas |
 |`Left`   | Touche flèche de Gauche |
 |`Right`  | Touche flèche de Droite |
+|`Tab`    | Touche Tabulation |
+|`Delete` |  |
+|`Insert` |  |
+|`Begin`  |  |
+|`End`    |  |
+|`PageUp` |  |
+|`PageDown`  |  |
+|`BackSpace`  |  |
