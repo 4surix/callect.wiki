@@ -1,7 +1,31 @@
 ## import
   
-Voir [les importations]().
+Voir [les importations](https://github.com/4surix/callect/wiki/Importation).
 
+## vars
+
+Affiche les zones des variables.  
+  
+```
+pomme = 'verte'
+
+@'pouf' {} [
+   poire = 'jaune'
+   print{vars{}}
+]
+
+pouf{}
+```
+Affiche:
+```python
+{
+    {'poire'='jaune'},
+    {'pomme'='verte', 'pouf'=<Objet pouf>}
+}
+```
+  
+Voir [Gestion des variables](https://github.com/4surix/callect/wiki/Gestion-des-variables) pour en savoir plus.  
+  
 ## type
   
 Retourne l'objet type de l'objet.  
@@ -38,13 +62,14 @@ print{'Piou piou piou'}
   
 On peut aussi le positionner précisément dans la console : 
 ```lua
+print{'abcd'}
 print{'e', 'x'=2, 'y'=1}
 ```
 Affiche `aecd`.
   
 ## printANSI
   
-Affiche du texte en plus d'être compatible avec les séquences d'échappement ANSI. Il y a aussi le module `ansi` à disposition.
+Comme `print` mais compatible avec les séquences d'échappement ANSI. Il y a aussi le module `ansi` à disposition.
   
 ```lua
 ANSI = import{'ansi'}
@@ -53,7 +78,7 @@ printANSI{ANSI.FG.red, "pomme", ANSI.FG.reset}
   
 ## input
   
-Demande une information à l'utilisateur.
+Demande une information à l'utilisateur. Cela retourne toujours un type [txt](https://github.com/4surix/callect/wiki/Types#txt).
 
 ```lua
 choix = input{'Que veut tu manger ?'}
@@ -67,7 +92,7 @@ Renvoie un type [table](https://github.com/4surix/callect/wiki/Types#table) cont
 now{} == {2020, 04, 26, 18, 34, 44}
 ```
 
-`now` posséde aussi une méthode `.time{}` qui renvoie un type [pos](https://github.com/4surix/callect/wiki/Types#pos) corespondant au temps UTC en seconde.
+`now` possède aussi une méthode `.time{}` qui renvoie un type [pos](https://github.com/4surix/callect/wiki/Types#pos) correspondant au temps UTC en seconde.
 
 ```lua
 now.time{} == 159303455.1961
