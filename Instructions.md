@@ -134,7 +134,7 @@ if pouet == 1 [
 
     down pouet < 5
 
-    pouet = pouet + 10
+    pouet = pouet + 7
 ]
 
 pouet == 2
