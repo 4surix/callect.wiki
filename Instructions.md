@@ -140,7 +140,17 @@ if pouet == 1 [
 pouet == 2
 ```
 
-# Modificateur de zone
+# Variables
+
+## del
+
+Permet de supprimer une variable.  
+  
+```
+pomme = 'rouge'
+
+del pomme
+```
 
 ## global
 
