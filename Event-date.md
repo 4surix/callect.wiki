@@ -1,6 +1,8 @@
 
 Les events, ou événements, se déclenche lorsque que quelque chose se produit.  
-Pour les cas des `event date`, cette chose qui se produit est un changement de date/heure, soit chaque seconde.  
+  
+Pour les cas des `event changedate`, cette chose qui se produit est un changement de date, donc chaque seconde.  
+   
 Cela créer des variables que vous pouvez utiliser :  
 - `an`, `año`, `year`
 - `mois`, `mes`, `month`
