@@ -158,10 +158,12 @@ C'est à la fois un objet et une fonction. L'ors de son appel, le code dans le b
 Si une table n'a pas été définie dans l'objet (`@'pomme' []`), l'objet est automatiquement appelé (`pomme` au lieu de `pomme{}`).
 - Méthodes spéciales :
     - [`call__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#call__)
+    - [`bool__`](https://github.com/4surix/callect/wiki/M%C3%A9thodes-sp%C3%A9ciales#bool__)
 - Code: 
 ```lua
 @'patatie' self {pouf} [
     self.piaf = pouf
+    return self
 ]
 
 patate = patatie{12345}
