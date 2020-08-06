@@ -169,7 +169,10 @@ a = 9
 
 @'cuik' {} [
    a = 765
+
    global a == 9
+
+   a == 765
 ]
 
 cuik{}
@@ -238,9 +241,9 @@ raise Incompatible{"C'est incompatible !"}
 
 Permet de gérer les exceptions.  
   
-```python
+```
 try pomme = "3" + 4
-except [
+except NotCompatible [
     pomme = 3 + 4 + 5
 ]
 else [
