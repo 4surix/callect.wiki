@@ -4,9 +4,9 @@
 ## for
 
 L'instruction for est utilisée pour récupérer chaque élément d'un objet.  
-
+  
 ```
-for caractère in "patatie" [
+for caractère in "pouet" [
     print{caractère}
 ]
 ```
@@ -14,7 +14,7 @@ for caractère in "patatie" [
 ## ifor
 
 L'instruction ifor est utilisée pour récupérer chaque index et élément d'un objet.  
-
+  
 ```
 ifor index, fruit in {"pomme", "poire", "fraise"} [
     print{"Fruit " + fruit:txt +" n°" + index:txt}
@@ -23,10 +23,10 @@ ifor index, fruit in {"pomme", "poire", "fraise"} [
 
 ## repeat
 
-Répète plusieurs fois le code.
-
+Répète plusieurs fois le code.  
+  
 ```
-repeat 20 [
+repeat 5 [
     print{"a"}
 ]
 ```
@@ -53,6 +53,23 @@ for a in {4, 2, 7, 5} [
 ]
 ```
 
+## continue
+
+Passe au prochain tour de boucle.  
+  
+```
+a = 0
+
+for a in {4, 2, 7, 5} [
+    if a == 7 [
+        continue
+    ]
+    a = a + 1
+]
+
+a == 3 // Au lieu de 4 //
+```
+
 # Condition
 
 ## if
@@ -65,7 +82,7 @@ if 5 == 5 [
 
 ## elif 
 ```
-if 5 == 5 [
+if 5 == 4 [
     print{'oui'}
 ] 
 elif 4 > 3 [
@@ -76,10 +93,10 @@ elif 4 > 3 [
 ## else
 
 ```
-if 5 == 5 [
+if 5 == 4 [
     print{'oui'}
 ]
-elif 4 > 3 [
+elif 4 > 7 [
     print{"pouf"}
 ]
 else [
@@ -87,10 +104,48 @@ else [
 ]
 ```
 
-# Autre
+# Modificateur de position
+
+## up
+
+Permet de revenir tout en haut du bloc si la condition est vrai.  
+  
+```
+pouet = 1
+
+if pouet == 1 [
+    pouet = pouet + 1
+
+    up pouet < 5
+
+    pouet == 5
+]
+```
+
+## down
+
+Permet de descendre tout en bas du bloc si la condition est vrai, donc d'ignorer tout le code en dessous.  
+  
+```
+pouet = 1
+
+if pouet == 1 [
+    pouet = pouet + 1
+
+    down pouet < 5
+
+    pouet = pouet + 10
+]
+
+pouet == 2
+```
+
+# Modificateur de zone
 
 ## global
 
+Permet de chercher, ou de modifier, des variables que globalement, donc partout sauf dans la zone actuel.  
+  
 ```
 a = 5
 
@@ -109,9 +164,48 @@ cuik{}
 
 a == 234
 ```
+```
+a = 9
+
+@'cuik' {} [
+   a = 765
+   global a == 9
+]
+
+cuik{}
+```
+
+## local
+
+Permet de chercher une variable mais que localement.  
+  
+Affichera `10`:
+```
+pomme = 10
+
+@'exemple' {} [
+   print{pomme}
+] 
+
+exemple{}
+```
+Lèvera l'exception `NotDefined` car la variable pomme n'est pas locale.
+```
+pomme = 10
+
+@'exemple' {} [
+   print{local pomme}
+] 
+
+exemple{}
+```
+
+# Objet
 
 ## return
 
+Permet de retourner une valeur quand un objet est appelé.   
+  
 ```
 @'cuik' {} [765]
 
@@ -123,8 +217,27 @@ cuik{} == 0
 cuik{} == 765
 ```
 
+# Exception
+
+## raise
+
+Permet de lever une exception.  
+  
+```
+@'Incompatible' {value:txt} [
+    self.value = value
+    self.txt__ = @self parent [return parent.value]
+    return self
+]
+
+raise Incompatible{"C'est incompatible !"}
+```
+`[L~7 in file ../exemple.cal] Incompatible: C'est incompatible !`
+
 ## try/except
 
+Permet de gérer les exceptions.  
+  
 ```python
 try pomme = "3" + 4
 except [
